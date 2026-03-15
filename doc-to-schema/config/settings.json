@@ -1,0 +1,21 @@
+{
+  "database_defaults": {
+    "engine": "InnoDB",
+    "charset": "utf8mb4",
+    "collate": "utf8mb4_general_ci"
+  },
+  "field_defaults": {
+    "id_type": "BIGINT UNSIGNED",
+    "string_default": "''",
+    "int_default": "0",
+    "decimal_default": "0.00"
+  },
+  "audit_fields": [
+    "created_at",
+    "updated_at",
+    "created_by",
+    "updated_by",
+    "deleted"
+  ],
+  "java_package_prefix": "com.moka.ats.jc.core"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "doc-to-schema",
+  "description": "解析需求文档或设计文档，根据 Moka 数据库设计规范自动生成 SQL 建表语句、字段设计文档、Java PO 类和测试数据。",
+  "version": "1.0.0"
+}
